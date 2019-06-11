@@ -10,8 +10,9 @@
 
 ### 2. 阶段目标
 
-1. Apache Flink 学习
-2. kafka学习
-3. Flink的Java开发
-4. HDFS做网盘存储图片
+1. Hadoop 学习
+2. Apache Flink 学习
+3. kafka学习
+4. Flink的Java开发
+5. HDFS做网盘存储图片
 
